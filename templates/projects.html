@@ -1,0 +1,200 @@
+{% extends "base.html" %}
+{% block title %}Projects{% endblock %} {% block
+styles %}
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/projects.css') }}"
+/>
+{% endblock %} {% block content %}
+
+<h1 class="page-title">My Projects</h1>
+
+<div class="projects-grid fade">
+  <!-- CARD 1 — VIDEO -->
+  <div class="project-card satu" data-target="modal-video1">
+    <img
+      src="{{ url_for('static', filename='images/thumb-vid1.jpeg') }}"
+      class="thumb"
+    />
+    <div class="info">
+      <h3>flat fun day</h3>
+      <p>Software: Capcut</p>
+    </div>
+  </div>
+
+  <!-- CARD 2 — DESIGN -->
+  <div class="project-card dua" data-target="modal-design1">
+    <img
+      src="{{ url_for('static', filename='images/edit1.jpg') }}"
+      class="thumb"
+    />
+    <div class="info">
+      <h3>favorite band</h3>
+      <p>Software: Adobe Lightroom</p>
+    </div>
+  </div>
+
+  <!-- CARD 3 — VIDEO -->
+  <div class="project-card tiga" data-target="modal-video2">
+    <img
+      src="{{ url_for('static', filename='images/thumb-vid2.jpeg') }}"
+      class="thumb"
+    />
+    <div class="info">
+      <h3>a day in my life</h3>
+      <p>Software: Capcut</p>
+    </div>
+  </div>
+
+  <!-- CARD 4 — DESIGN -->
+  <div class="project-card empat" data-target="modal-design2">
+    <img
+      src="{{ url_for('static', filename='images/edit2.jpg') }}"
+      class="thumb"
+    />
+    <div class="info">
+      <h3>dark midnight apartment</h3>
+      <p>Software: Adobe Lightroom</p>
+    </div>
+  </div>
+
+  <!-- CARD 5 — VIDEO -->
+  <div class="project-card tiga" data-target="modal-video3">
+    <img
+      src="{{ url_for('static', filename='images/thumb-vid3.jpeg') }}"
+      class="thumb"
+    />
+    <div class="info">
+      <h3>guys</h3>
+      <p>Software: Capcut</p>
+    </div>
+  </div>
+
+  <!-- CARD 6 — DESIGN -->
+  <div class="project-card empat" data-target="modal-design3">
+    <img
+      src="{{ url_for('static', filename='images/edit3.jpg') }}"
+      class="thumb"
+    />
+    <div class="info">
+      <h3>changing vibes café</h3>
+      <p>Software: Adobe Lightroom + Alight Motion</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== MODALS ===================== -->
+
+<!-- MODAL VIDEO 1 -->
+<div class="modal" id="modal-video1">
+  <div class="modal-content-video fade">
+    <button class="close">&times;</button>
+    <video
+      src="{{ url_for('static', filename='videos/video1.mp4') }}"
+      controls
+    ></video>
+    <p class="caption">
+      Video kecil yang kubuat waktu lagi santai sendirian di kamar. Keseharianku
+      lagi datar-datarnya, tapi justru itu momen yang paling kusuka, nyalain TV,
+      nonton YouTube, dan menikmati hari yang simple. Cinematic pendek tentang
+      hari flat yang tetap terasa menyenangkan.
+    </p>
+  </div>
+</div>
+
+<!-- MODAL VIDEO 2 -->
+<div class="modal" id="modal-video2">
+  <div class="modal-content-video fade">
+    <button class="close">&times;</button>
+    <video
+      src="{{ url_for('static', filename='videos/video2.mp4') }}"
+      controls
+    ></video>
+    <p class="caption">
+      Tugas mata kuliah Bahasa Inggris, tapi kubikin dengan effort lebih karena
+      aku suka editing dan suka bahasa Inggris. Mulai dari bangun pagi sampai
+      mau tidur, semua kegiatanku kurekam dan kususun jadi satu cerita harian
+      yang rapi dan estetik.
+    </p>
+  </div>
+</div>
+
+<!-- MODAL VIDEO 3 -->
+<div class="modal" id="modal-video3">
+  <div class="modal-content-video fade">
+    <button class="close">&times;</button>
+    <video
+      src="{{ url_for('static', filename='videos/video3.mp4') }}"
+      controls
+    ></video>
+    <p class="caption">
+      Video ini lahir karena akhir-akhir ini aku sering denger lagu
+      <b>Guys</b> dari <b>The 1975</b>, lagu yang vibes-nya sangat hangat dan
+      penuh makna tentang persahabatan. Aku jadi keinget banyak temanku,
+      beberapa masih sering ketemu, beberapa lain sudah jarang sekali, bahkan
+      ada yang terasa jauh karena waktu dan kesibukan masing-masing. Di video
+      ini aku rangkai berbagai footage kenangan bareng mereka, ditemani lagu
+      <i>Guys</i> sebagai soundtrack. Hasilnya jadi video pendek yang terasa
+      nostalgic, hangat, dan penuh memori indah bareng orang-orang yang pernah
+      ada dan tetap berharga sampai sekarang.
+    </p>
+  </div>
+</div>
+
+<!-- MODAL DESIGN 1 -->
+<div class="modal" id="modal-design1">
+  <div class="modal-content-design fade">
+    <button class="close">&times;</button>
+    <img
+      src="{{ url_for('static', filename='images/edit1.jpg') }}"
+      width="400"
+    />
+    <p class="caption">
+      Pulang dari mall bareng mama, singgah di sebuah warung siomay yang
+      unexpectedly aesthetic. Ada lagu The 1975 yang lagi diputar, terus aku
+      lihat dekor disc bertema mereka. Aku foto dan edit di Lightroom biar
+      kerasa lebih clean dan profesional.
+    </p>
+  </div>
+</div>
+
+<!-- MODAL DESIGN 2 -->
+<div class="modal" id="modal-design2">
+  <div class="modal-content-design fade">
+    <button class="close">&times;</button>
+    <img
+      src="{{ url_for('static', filename='images/edit2.jpg') }}"
+      width="400"
+    />
+    <p class="caption">
+      Malam Minggu keliling CPI sama teman-teman, dan di jalan pulang aku
+      ngelihat sebuah apartment yang gelap tapi bentuknya unik. Feel-nya
+      cinematic banget, jadi langsung aku foto dan edit di Lightroom biar mood
+      malamnya makin kerasa.
+    </p>
+  </div>
+</div>
+
+<!-- MODAL DESIGN 3 -->
+<div class="modal" id="modal-design3">
+  <div class="modal-content-design fade">
+    <button class="close">&times;</button>
+    <img
+      src="{{ url_for('static', filename='images/edit3.jpg') }}"
+      width="400"
+    />
+    <p class="caption">
+      Foto ini aku ambil waktu jalan-jalan sekeluarga di Popsa. Di sana ada
+      sebuah café bernama <b>LAKU Patisserie</b> dan ambience-nya langsung bikin
+      jatuh hati. Saat malam lampu utamanya dimatikan, lalu tiap meja hanya
+      diterangi lampu kuning hangat, sementara di sudut café ada cahaya biru
+      lembut yang bikin warna ruangannya tetap balance. Suasananya calm, adem,
+      dan cocok banget buat nugas atau sekadar duduk menikmati waktu. Foto ini
+      aku ambil karena momen dan warnanya terasa tenang, intimate, dan estetik
+      banget.
+    </p>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/projects.js') }}"></script>
+{% endblock %}

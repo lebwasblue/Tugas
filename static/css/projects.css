@@ -1,0 +1,132 @@
+:root {
+  --bg: #080a13;
+  --bg-mid-gradient: #1c2036;
+
+  --accent-main: #3e7bfa;
+  --accent-light: #6aa0ff;
+  --accent-mid: #3e7dfa;
+  --accent-dark: #233b9e;
+
+  --btn: var(--accent-light);
+  --btn-hover: var(--accent-main);
+
+  --accent-glow: rgba(76, 202, 240, 0.8);
+
+  --text: #eaf6ff;
+  --subtext: #b9cbe0;
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 35px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.project-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+  overflow: hidden; /* biar efek glow/zoom stay inside */
+  cursor: pointer;
+  transition: 0.4s ease;
+  border-radius: 20px;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 20px rgba(76, 202, 240, 0.5);
+}
+
+.thumb {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.info {
+  padding: 18px 20px;
+}
+
+.info h3 {
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+
+.info p {
+  color: var(--subtext);
+  font-size: 14px;
+}
+
+/* MODAL ============================ */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(8px);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 10000;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal-content-video {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 22px;
+  padding: 20px;
+  width: 70%;
+  max-width: 50vw;
+  max-height: 90vh;
+  overflow: auto;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.modal-content-design {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 22px;
+  padding: 20px;
+  width: 30%;
+  max-width: 40vw;
+  max-height: 90vh;
+  overflow: auto;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.modal-content-video video,
+.modal-content-design img {
+  width: 100%;
+  border-radius: 14px;
+  margin-bottom: 15px;
+}
+
+.close {
+  background: none;
+  color: var(--text);
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  float: right;
+  margin-bottom: 10px;
+}
+
+.caption {
+  color: var(--subtext);
+  margin-top: 10px;
+  font-size: 14px;
+}

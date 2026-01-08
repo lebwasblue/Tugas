@@ -1,0 +1,206 @@
+:root {
+  --bg: #080a13;
+  --bg-mid-gradient: #1c2036;
+
+  --accent-main: #3e7bfa;
+  --accent-light: #6aa0ff;
+  --accent-mid: #2257c2;
+  --accent-dark: #233b9e;
+
+  --btn: var(--accent-mid);
+  --btn-hover: var(--accent-main);
+
+  --accent-glow: rgba(76, 202, 240, 0.8);
+
+  --text: #eaf6ff;
+  --subtext: #b9cbe0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  color: var(--text);
+  line-height: 1.6;
+  background-image: linear-gradient(
+    to bottom right,
+    var(--bg),
+    var(--bg-mid-gradient)
+  );
+  transition: 0.5s ease;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+p {
+  font-size: 1.1rem;
+  line-break: 1.6;
+}
+
+.main-header {
+  border-radius: 0 0 50px 50px;
+  padding: 30px 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.nav-title {
+  font-size: 1.6rem;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.nav-title:hover {
+  text-shadow: 0 0 8px var(--accent-glow, 0,8);
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+}
+
+.nav-link {
+  position: relative;
+  margin-left: 40px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  transition: 0.3s ease;
+  padding-bottom: 8px;
+}
+
+.nav-link:hover {
+  text-shadow: 0 0 10px #fff
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    width: 0%;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #4cc9f0, #4895ef, #4361ee, #3f37c9);
+    transition: width 0.3s ease;
+    filter: drop-shadow(0 3px 8px #68b1ff);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link.active::after {
+    width: 100%;
+}
+
+main {
+  padding: 60px;
+  min-height: 70vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-inline: 24px;
+}
+
+.section {
+  padding: 80px 120px;
+}
+
+footer {
+  text-align: center;
+  padding: 45px 0;
+  color: var(--subtext);
+  font-size: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  margin-top: 60px;
+}
+
+/* CSS UNTUK HOME */
+/* -------- HOME HERO ---------- */
+.home-hero {
+  padding: 0;
+  margin: 0;
+  height: 100vh; /* menyesuaikan tinggi navbar */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* GLASS CONTAINER */
+.hero-glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border-radius: 25px;
+  padding: 60px 80px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+}
+
+/* HERO TEXT */
+.hero-title {
+  font-size: 5rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.hero-sub {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  color: var(--subtext);
+}
+
+/* BUTTON */
+.hero-btn {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  background: var(--btn);
+  transition: 0.6s ease;
+  color: #d6e0e8;
+  font-size: 1rem;
+}
+
+.hero-btn:hover {
+  color: var(--text);
+  box-shadow: 0 0 10px var(--accent-glow);
+  background: var(--btn-hover);
+  transform: scale(1.05);
+}
+
+/* animasi global page */
+.fade {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: 0.6s ease;
+}
+
+.fade.show1 {
+  opacity: 1;
+  transform: translateY(0);
+}

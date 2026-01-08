@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <title>{% block title %}Home{% endblock %}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    {% block styles %}{% endblock %}
+</head>
+<body>
+    <header class="main-header">
+        <a href="/home" style="font-weight:700; letter-spacing:1px;" class="nav-title">alob.dev</a>
+        <nav class="links">
+            <a href="/home" class="nav-link {{ 'active' if request.path=='/home' else '' }}">Home</a>
+            <a href="/portofolio" class="nav-link {{ 'active' if request.path=='/portofolio' else '' }}">Portofolio</a>
+            <a href="/projects" class="nav-link {{ 'active' if request.path=='/projects' else '' }}">Projects</a>
+        </nav>
+    </header>
+
+    <main class="{% block main_class %}{% endblock %}">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        © 2025 alob — All rights reserved
+    </footer>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

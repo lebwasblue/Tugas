@@ -1,0 +1,112 @@
+{% extends "base.html" %}
+{% block title %}Portofolio{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/portofolio.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="portofolio-page">
+
+    <div class="container">
+        <div class="glass between fade">
+            <header class="p-header">
+                <h1>Andi Muhammad Alif Maulana</h1>
+                <div class="role">
+                    <p>Junior Graphic Designer • Junior Video Editing • Photography • Videography</p>
+                </div>
+            </header>
+
+            <div class="about">
+                <div class="isi-about"> 
+                    <h3 class="section-title">About me</h3>
+                    <p class="desc">
+                        Halo, Aku Alif! Aku suka sama segala hal berbau media. Mulai dari foto, video, editing, sampai desain grafis yang minimalis dan bersih. Meskipun skill-ku di foto/video dan coding masih di level basic, aku senang banget ngulik, belajar hal baru, dan bikin sesuatu yang rapi serta enak dilihat. Dalam kerja, aku cenderung terstruktur dan detail-oriented, tapi tetap fleksibel kalau situasinya menuntut. Aku suka proses ngatur elemen-elemen kecil, nyari komposisi yang pas, dan memastikan semuanya keliatan clean. Style favoritku itu minimalis dengan sentuhan glassmorphism ala Apple yang elegan, ringan, tapi tetap sederhana. Aku juga suka warna biru (mulai dari dark sampai pastel), dan sering menyelipkan animasi kecil yang halus biar tampilan jadi hidup tapi nggak berlebihan. Sekarang aku lagi memperdalam desain, media, dan sedikit front-end, sambil ngerjain proyek-proyek yang bikin aku bisa terus belajar dan berkembang.
+                    </p>
+
+                    <h3 class="contact-title">Contact</h3>
+                    <p class="contact">
+                        <a href="mailto:andimuhalif21@gmail.com" class="gmail"><span>Gmail</span></a>
+                        <a href="https://www.instagram.com/alebslife/" class="ig"><span>Instagram</span></a>
+                        <a href="https://wa.me/qr/QZPJLY7SHRFKI1" class="wa"><span>WhatsApp</span></a>
+                    </p>
+                </div>
+
+                <div class="photo-wrapper">
+                    <img src="{{ url_for('static', filename='images/gweh.png') }}" alt="My foto" class="photo">
+                </div>
+            </div>
+        </div>
+
+        <div class="glass fade">
+            <div class="grid">
+
+                <div class="col">
+                    <h3>Education</h3>
+                    <ul>
+                        <li>2024 - Now</li>
+                        <li>Politeknik Nusantara Makassar / Keamanan Sistem Informasi</li>
+                    </ul>
+                    <ul>
+                        <li>2021 - 2024</li>
+                        <li>SMKN 7 Makassar / Rekayasa Perangkat Lunak</li>
+                    </ul>
+                </div>
+
+                <div class="col">
+                    <h3>Address</h3>
+                    <ul>
+                        <li>Indonesia</li>
+                        <li>Jl. Antang Raya No.57, Antang, Kec. Manggala, Kota Makassar, Sulawesi Selatan 90345</li>
+                    </ul>
+                </div>
+
+                <div class="col">
+                    <h3>Soft skill</h3>
+                    <ul>
+                        <li>Teamwork</li>
+                        <li>Critical Thinking</li>
+                        <li>Time Management</li>
+                    </ul>
+                </div>
+
+                <div class="col">
+                    <h3>Technical skill</h3><br>
+                        <div class="tags">
+                            <div class="tag capcut"><img src="{{ url_for('static', filename='images/capcut.png') }}" alt="capcut">
+                                <span class="tooltip-capcut">Capcut</span>
+                            </div>
+                            <div class="tag am"><img src="{{ url_for('static', filename='images/alightmotion.png') }}" alt="am">
+                                <span class="tooltip-am">Alight Motion</span>
+                            </div>
+                            <div class="tag lr"><img src="{{ url_for('static', filename='images/lightroom2.png') }}" alt="lr">
+                                <span class="tooltip-lr">Lightroom</span>
+                            </div>
+                        </div>
+                </div>
+
+                <div class="col">
+                    <h3>Interest</h3>
+                    <ul>
+                        <li>Designing</li>
+                        <li>Technology</li>
+                        <li>Editing</li>
+                        <li>Photo/Video</li>
+                    </ul>
+                </div>
+
+                <div class="col">
+                    <h3>Language</h3>
+                    <ul>
+                        <li>Bahasa Indonesia</li>
+                        <li>English</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+    </div> <!-- end .container -->
+
+</div> <!-- end .portofolio-page -->
+{% endblock %}
